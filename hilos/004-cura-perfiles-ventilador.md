@@ -13,3 +13,11 @@
 
 ## Bitácora
 - **2026-12-15** — Hilo abierto.
+- **2026-12-15** — Prueba 1 (`mount.stl`, 59×32×46 mm, sin soportes) sobre «PETG MEC Calibrado» + ajustes de usuario:
+  | Ajuste | Perfil base | Prueba 1 | Por qué |
+  |---|---|---|---|
+  | Soportes | sí (árbol) | **no** | lo pide la pieza |
+  | Adherencia | skirt | **brim 4 mm, separación 0,1 mm** | brim que se despega fácil |
+  | Z-hop | apagado | **0,4 mm (solo si choca)** | evitar choques con bordes levantados |
+  | Tiempo mín. de capa | 4,2 s | **8 s** | pieza chica: que cada capa enfríe |
+  | Relleno | 30 % gyroid | 18 % (ya estaba) | — |
