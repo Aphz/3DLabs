@@ -1,0 +1,22 @@
+# Ender-3 V2 — ficha
+
+## Hardware
+- Placa Creality 4.2.2 (STM32F103), conexión USB CH340 a **250000 baudios**.
+- Sonda CR-Touch, offset X−31,4 Y−40,4 Z−3,32 mm.
+- Extrusor/hotend Sprite Pro (directo, hasta 300 °C, termistor tipo 13).
+- Carrete al costado, dentro de un deshumidificador.
+
+## Firmware instalado
+- Marlin 2.1.3 MRiscoC `Ender3V2-422-BLTUBL-T13-MPC` (27-01-2024). Usa *classic jerk* (no junction deviation). Ver [hilo 003](../../hilos/003-ender-firmware.md).
+
+## Configuración (M503 del 2026-12-15, [copia](m503-2026-12-15.txt))
+- Volumen en firmware 230 × 230 × 248 mm. Cura asume 235 × 235 × 250 (revisar en [hilo 004](../../hilos/004-cura-perfiles-ventilador.md)).
+- Pasos X/Y 81,2 · Z 392,6 · E 431,4.
+- Aceleración impresión 500 / viaje 1000 / retracción 800 · jerk X/Y 6,9 · Z máx 10 mm/s.
+- Control de temperatura MPC (hotend), PID (cama). Sensor de filamento OFF. Recuperación por corte ON.
+- UBL: malla 9×9 en slot 0. Ver [hilo 001](../../hilos/001-ender-nivelacion-malla.md).
+
+## Lo que cuenta Nicolás
+- La nivelación física de la cama es buena.
+- Falla desde ~10–12 cm de altura: capas corridas, falta de material, despegue o choque, mala unión entre capas, capas más separadas en un extremo.
+- Nunca imprimió algo grande; bordes de la cama mal configurados; velocidad sin optimizar; ventilador de capa nunca ajustado.

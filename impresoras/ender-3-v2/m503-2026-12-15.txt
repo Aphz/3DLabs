@@ -1,0 +1,79 @@
+>>> M503
+echo:; Linear Units:
+echo:  G21 ; (mm)
+echo:; Temperature Units:
+echo:  M149 C ; Units in Celsius
+echo:; Filament settings (Disabled):
+echo:  M200 S0 D1.75
+echo:; Steps per unit:
+echo:  M92 X81.20 Y81.20 Z392.60 E431.40
+echo:; Max feedrates (units/s):
+echo:  M203 X500.00 Y500.00 Z10.00 E45.00
+echo:; Max Acceleration (units/s2):
+echo:  M201 X500.00 Y500.00 Z100.00 E1000.00
+echo:; Acceleration (units/s2) (P<print-accel> R<retract-accel> T<travel-accel>):
+echo:  M204 P500.00 R800.00 T1000.00
+echo:; Advanced (B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> X<max_jerk> Y<max_jerk> Z<max_jerk> E<max_jerk>):
+echo:  M205 B20000.00 S0.00 T0.00 X6.90 Y6.90 Z0.40 E5.00
+echo:; Unified Bed Leveling:
+echo:  M420 S0 Z10.00 ; Leveling OFF
+
+Unified Bed Leveling System v1.01 inactive
+echo:Active Mesh Slot 0
+echo:EEPROM can hold 7 meshes.
+
+echo:; Material heatup parameters:
+echo:  M145 S0 H219.00 B63.00 F128
+echo:  M145 S1 H240.00 B90.00 F128
+echo:  M145 S2 H240.00 B80.00 F128
+echo:  M145 S3 H230.00 B45.00 F128
+echo:; Bed PID:
+echo:  M304 P176.01 I34.38 D600.79
+echo:; Display Sleep:
+echo:  M255 S5 ; (minutes)
+echo:; LCD Brightness:
+echo:  M256 B127
+echo:; Power-loss recovery:
+echo:  M413 S1 ; ON
+echo:; Retract (S<length> F<feedrate> Z<lift>):
+echo:  M207 S5.00 W13.00 F2400.00 Z0.80
+echo:; Recover (S<length> F<feedrate>):
+echo:  M208 S0.00 W0.00 F2400.00
+echo:; Z-Probe Offset:
+echo:  M851 X-31.40 Y-40.40 Z-3.32 ; (mm)
+echo:; Hotend Idle Timeout:
+  M86 B0 E0 S600 T170
+echo:; Filament load/unload:
+echo:  M603 L0.00 U100.00 ; (mm)
+echo:; Filament runout sensor:
+echo:  M412 S0 D25.00 ; Sensor OFF
+echo:; Model predictive control:
+echo:  M306 E0 P40.00 C9.09 R1.0888 A0.0598 F0.0609 H0.0056
+echo:; Physical minimums:
+echo:  C100 X0 Y0
+echo:; Physical maximums:
+echo:  C101 X230 Y230 Z248
+echo:; Bed size:
+echo:  C102 X230 Y230
+echo:; Mesh inset and leveling settings:
+echo:  C29 L25 R197 F25 B188 X9 Y9 T60 V1 ; 9x9 T=60 C
+echo:; Max Extruder temperature:
+echo:  C104 T300
+echo:; Park Head:
+echo:  C125 X229 Y220 Z20
+echo:; Filament runout sensor:
+echo:  C412 M0 ; Active mode: LOW
+echo:; Invert Extruder:
+echo:  C562 E0 ; No inverted
+echo:; Probe Z Fix, Speed and Multiple Probing:
+echo:  C851 F0.00000 S480 M2
+ok P15 B15
+
+>>> M420
+echo:Bed Leveling OFF
+echo:Fade Height 10.00
+ok P15 B15
+
+>>> M105
+ok T:26.08 /0.00 B:26.21 /0.00 @:0 B@:0
+
