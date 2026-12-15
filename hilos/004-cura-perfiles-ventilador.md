@@ -23,5 +23,5 @@
   | Relleno | 30 % gyroid | 18 % (ya estaba) | — |
 - **2026-12-15 17:55** — Prueba 1 lanzada: G-code subido por USB a la SD de la impresora (`MOUNT1.GCO`, 2,8 MB, ~12 KB/s, 0 errores) e iniciada desde la SD. Estimado Cura: 94 min, 3,85 m de filamento.
 - **2026-12-15** — Referencia anterior (`base_reflectante_cuna_plana`, impreso antes de activar la malla, brim sin separación): paredes buenas; **brim levantado y despegado en el lado derecho/trasero**, el lado izquierdo adherido. Coincide con la columna baja de la malla (X≈175) sin compensar. Remates de los nervios superiores con gotitas (retracción/costura).
-- **2026-12-15** — Prueba 1 al 49 %: Nicolás subió el hotend a **252 °C** (a 250 quedaba blanquecino). Ventilador 50 % (127). Pantalla muestra velocidad 60 % (a confirmar si fue bajada a mano).
+- **2026-12-15** — Prueba 1 al 49 %: Nicolás subió el hotend a **252 °C** (a 250 quedaba blanquecino). Ventilador 50 % (127). Pantalla muestra «60» junto al ícono de velocidad: es la velocidad actual en mm/s (= `speed_print` 60 del perfil), no un porcentaje. Nadie tocó la velocidad.
 - Observación: bloque calefactor del Sprite Pro con residuos quemados y **sin calcetín de silicona** → limpiar y poner calcetín (temperatura más estable, menos gotas).
