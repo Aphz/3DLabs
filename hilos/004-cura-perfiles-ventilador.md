@@ -21,3 +21,4 @@
   | Z-hop | apagado | **0,4 mm (solo si choca)** | evitar choques con bordes levantados |
   | Tiempo mín. de capa | 4,2 s | **8 s** | pieza chica: que cada capa enfríe |
   | Relleno | 30 % gyroid | 18 % (ya estaba) | — |
+- **2026-12-15 17:55** — Prueba 1 lanzada: G-code subido por USB a la SD de la impresora (`MOUNT1.GCO`, 2,8 MB, ~12 KB/s, 0 errores) e iniciada desde la SD. Estimado Cura: 94 min, 3,85 m de filamento.
