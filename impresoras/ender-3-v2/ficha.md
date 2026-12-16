@@ -7,7 +7,7 @@
 - Carrete al costado, dentro de un deshumidificador.
 
 ## Firmware instalado
-- Marlin 2.1.3 MRiscoC `Ender3V2-422-BLTUBL-T13-MPC` (27-01-2024). Usa *classic jerk* (no junction deviation). Ver [hilo 003](../../hilos/003-ender-firmware.md).
+- Desde 2026-12-16: Marlin 2.1.4 MRiscoC 20260106 compilado a medida `Ender3V2-422-BLTUBL-T13-MPC` (junction deviation 0,10). Antes: 2.1.3 del 27-01-2024 con classic jerk. Ver [hilo 003](../../hilos/003-ender-firmware.md).
 
 ## Configuración (M503 del 2026-12-15, [copia](m503-2026-12-15.txt))
 - Volumen en firmware 230 × 230 × 248 mm. Cura asume 235 × 235 × 250 (revisar en [hilo 004](../../hilos/004-cura-perfiles-ventilador.md)).
