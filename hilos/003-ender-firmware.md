@@ -19,3 +19,4 @@ La versión gratuita para V2 4.2.2 en GitHub usa termistor 1 (máx. 275 °C); el
 
 ## Bitácora
 - **2026-12-15** — Compilado OK con PlatformIO (`STM32F103RC_creality`, 220 KB): `firmware/Ender3V2-422-BLTUBL-T13-MPC-20260106-JD.bin`, reporta «Marlin 2.1.4 MRiscoC Ender3V2-422-BLTUBL-T13-MPC». SHA-256 `d76e722c95aa985fb14e22239b99e063fa849e3f444462122af1be20d258f551`. **Aún no flasheado.**
+- **2026-12-16** — Respaldo completo antes de flashear (`respaldo-pre-flasheo-2026-12-16.txt`: M115, M503, malla). Script de restauración `firmware/restaurar-config.gcode` (29 ajustes + 81 puntos de malla vía `M421`; M205 sin jerk X/Y/Z por junction deviation). Firmware copiado a la SD como `E3V2-MRiscoC-20260106-JD.bin` (SHA-256 verificado).
