@@ -27,3 +27,16 @@
 - Observación: bloque calefactor del Sprite Pro con residuos quemados y **sin calcetín de silicona** → limpiar y poner calcetín (temperatura más estable, menos gotas).
 - **2026-12-16** — Resultado prueba 1 (`mount.stl`, soporte GoPro-style para DJI Osmo Nano): terminación buena, sin capas separadas por adherencia. **Falla funcional:** una aleta del broche (la del lado trasero de la cama) se cortó en la raíz con fractura limpia al montarla. Causa: aleta que flexiona en el plano XY hecha con solo 2 paredes (0,8 mm) + 18 % de relleno → la raíz queda casi hueca y concentra la tensión. Además: algo de porosidad en voladizos y una separación de pared en una oreja GoPro al apretarla a mano.
   - Propuesta v1 mecánico: capa 0,20 · **5 paredes** · arriba/abajo 1,6 mm · **relleno 50 % gyroid** · 252 °C · ventilador 40 %.
+- **2026-12-16** — Creado perfil **«PETG · mecánico · v1»** (copia de «PETG MEC Calibrado» + cambios; archivos en `cura/perfiles/petg-mecanico-v1/`) y seleccionado en la máquina; ajustes sueltos de usuario limpiados.
+  | Ajuste | PETG MEC Calibrado | PETG · mecánico · v1 |
+  |---|---|---|
+  | Capa | 0,24 | **0,20** (1.ª capa 0,24) |
+  | Paredes | 2 | **6** (pedido de Nicolás) |
+  | Arriba/abajo | 1,2 mm | **1,6 mm** |
+  | Relleno | 30 % gyroid | **50 % gyroid** |
+  | Hotend | 250 °C | **252 °C** |
+  | Ventilador | máx. 50 % | **fijo 40 %** |
+  | Adherencia | skirt | **brim 4 mm, separación 0,1** |
+  | Soportes | árbol | **no** |
+  | Z-hop | no | **0,4 mm solo si choca** |
+  | Tiempo mín. capa | 4,2 s | **8 s** |
