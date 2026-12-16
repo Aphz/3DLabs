@@ -40,3 +40,4 @@
   | Soportes | árbol | **no** |
   | Z-hop | no | **0,4 mm solo si choca** |
   | Tiempo mín. capa | 4,2 s | **8 s** |
+- **2026-12-16 ~17:50** — Prueba 2 lanzada con «PETG · mecánico · v1» y firmware 2.1.4 (`MOUNT2.GCO`, 4,0 MB, subido por USB). Estimado: 2 h 16 min, 4,73 m.
