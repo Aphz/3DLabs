@@ -11,3 +11,5 @@ Modelo de prueba de exposición: pendiente (el `.phz` de la Sonic Mini original 
 Preparada para Chitubox: bola hueca inclinada 17°, soportes solo en la cara plana y la espiga. Perfil: el de los perros con la base bajada a 4 capas × 18–20 s; exposición normal 3,0 s; 0,05 mm. Sin calibrar.
 
 Fuentes (20-12): tabla oficial de Creality (transparentes piden más exposición), perfiles Liqcreate para la 8K S (base 1–2 capas a ~20 s, 6 mm, 90/120 mm/min, descanso 2 s), guía de soportes de Phrozen (contacto «None», balsa Skate). Perfil propuesto para la bolita: 3,0 s · base 4 × 18–20 s · 6 transición · descanso 1,5–2 s.
+
+**Tanda 1 lista para laminar (20-12):** 9 bolitas azules en la 8K S, Chitubox Basic 2.3. Perfil: copia del de fábrica de Phrozen para la 8K S con normal 3,0 s y base 4 × 20 s (movimientos de fábrica). Soportes Light con contacto «None», punta 0,30, profundidad 0,2; balsa Skate de 0,8 mm. 62 ml (17,4 de soportes), 3 h 12 min.
