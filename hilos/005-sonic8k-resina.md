@@ -9,3 +9,5 @@ Modelo de prueba de exposición: pendiente (el `.phz` de la Sonic Mini original 
 
 ## Bolita de Navidad (20-12)
 Preparada para Chitubox: bola hueca inclinada 17°, soportes solo en la cara plana y la espiga. Perfil: el de los perros con la base bajada a 4 capas × 18–20 s; exposición normal 3,0 s; 0,05 mm. Sin calibrar.
+
+Fuentes (20-12): tabla oficial de Creality (transparentes piden más exposición), perfiles Liqcreate para la 8K S (base 1–2 capas a ~20 s, 6 mm, 90/120 mm/min, descanso 2 s), guía de soportes de Phrozen (contacto «None», balsa Skate). Perfil propuesto para la bolita: 3,0 s · base 4 × 18–20 s · 6 transición · descanso 1,5–2 s.
