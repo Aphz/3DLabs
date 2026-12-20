@@ -13,3 +13,4 @@
 
 ## Próximo paso
 - Prueba de impresión PETG con la malla activa.
+- **2026-12-19** — Revisión antes de imprimir `base_angulada_ducha.gcode` (solo lectura): el start G-code de la máquina «Creality Ender-3 / Ender-3 v2» en Cura sigue con `G28` → `M420 S1`; ese archivo no se modifica desde el 2026-12-15, porque los cambios del 19-dic tocaron perfil, ajustes de usuario y post-procesado, no el start G-code. El G-code se cortó con esa máquina, así que trae `M420 S1` y la malla se carga. No se pudo abrir el archivo de la SD porque ya estaba en la impresora y no quedó copia en el Mac. Tras el flasheo del 16-dic la malla 9×9 quedó restaurada en EEPROM con fade OFF (hilo 003).
