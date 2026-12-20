@@ -41,3 +41,4 @@
   | Z-hop | no | **0,4 mm solo si choca** |
   | Tiempo mín. capa | 4,2 s | **8 s** |
 - **2026-12-16 ~17:50** — Prueba 2 lanzada con «PETG · mecánico · v1» y firmware 2.1.4 (`MOUNT2.GCO`, 4,0 MB, subido por USB). Estimado: 2 h 16 min, 4,73 m.
+- **2026-12-19** — `base_angulada_ducha.stl` (base para soporte de ducha, 56×81,5×52 mm, cara del muro sobre la cama, sin soportes). Perfil «PETG · mecánico · v1» + usuario: **4 paredes, 15 % gyroid** (pieza sin viento ni golpes; con 50 % eran 18 h 27 min y 105 g). Estimado: **7 h 21 min, 57 g, 18,74 m**. Aprendizaje: con este perfil la Ender gasta ~2 m de filamento por hora; el tiempo depende del plástico, no del tamaño de la pieza.
