@@ -42,3 +42,14 @@
   | Tiempo mín. capa | 4,2 s | **8 s** |
 - **2026-12-16 ~17:50** — Prueba 2 lanzada con «PETG · mecánico · v1» y firmware 2.1.4 (`MOUNT2.GCO`, 4,0 MB, subido por USB). Estimado: 2 h 16 min, 4,73 m.
 - **2026-12-19** — `base_angulada_ducha.stl` (base para soporte de ducha, 56×81,5×52 mm, cara del muro sobre la cama, sin soportes). Perfil «PETG · mecánico · v1» + usuario: **4 paredes, 15 % gyroid** (pieza sin viento ni golpes; con 50 % eran 18 h 27 min y 105 g). Estimado: **7 h 21 min, 57 g, 18,74 m**. Aprendizaje: con este perfil la Ender gasta ~2 m de filamento por hora; el tiempo depende del plástico, no del tamaño de la pieza.
+- **2026-12-20** — Creado **«TPU · topes · v1»** (copia de «TPU GRILON3» + cambios) para `table_corner.stl` (tope de esquina de mueble, 46,6×46,6×35 mm, 23 cm³). Filamento: Grilon3 SimpliFlex naranja 1,75 mm, etiqueta 220–240 °C, cama ambiente. Material en Cura: «Generic TPU» (`generic_tpu_175`; el id `generic_tpu_175_creality_ender3` no existe y Cura rechaza la máquina).
+  | Ajuste | TPU GRILON3 | TPU · topes · v1 |
+  |---|---|---|
+  | Hotend | 240 °C | **230 °C** (centro de la etiqueta) |
+  | Cama | 45 °C (1.ª 42) | 45 °C (1.ª 42), se mantiene por adherencia aunque la etiqueta dice ambiente |
+  | Velocidad | 39 mm/s | **25 mm/s** (1.ª capa 15) |
+  | Retracción | 0,9 mm a 24 | **0,8 mm a 25** (Sprite Pro es directo) |
+  | Paredes / relleno | 4 / 45 % gyroid | **3 / 20 % gyroid** (que amortigüe) |
+  | Soportes | árbol | **no** |
+  | Ventilador / capa | 30 % / 0,24 | igual |
+  Pendiente: tiempo real al cortar (lo hace Nicolás) y resultado de la pieza.
