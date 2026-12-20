@@ -1,0 +1,9 @@
+{
+    "name": "Prefijo de material",
+    "author": "Taller",
+    "version": "1.0.0",
+    "description": "Antepone el tipo de material en mayúsculas al nombre del trabajo (TPU_pieza, PETG_pieza).",
+    "api": 8,
+    "supported_sdk_versions": ["8.13.0"],
+    "i18n-catalog": "cura"
+}

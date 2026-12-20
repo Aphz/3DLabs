@@ -53,3 +53,11 @@
   | Soportes | árbol | **no** |
   | Ventilador / capa | 30 % / 0,24 | igual |
   Pendiente: tiempo real al cortar (lo hace Nicolás) y resultado de la pieza.
+- **2026-12-20** — Orden de perfiles (pedido de Nicolás: perfiles por material y uso, nunca por pieza):
+  - «TPU · topes · v1» renombrado a **«TPU · v1»**, el perfil general de TPU (Grilon3 SimpliFlex 95A). «TPU GRILON3» retirado: sus archivos están en `cura/perfiles/retirados/`. Archivos de «TPU · v1» en `cura/perfiles/tpu-v1/`.
+  - «TPU · v1»: **240 °C** (lo que usaban los G-code «TPUCal» que funcionaron) · cama 45/42 · capa 0,20 (1.ª 0,24) · 25 mm/s, pared externa 15, internas 25, viaje 120 · retracción 0,8 mm a 25 · 3 paredes · 15 % gyroid · ventilador 30 % · sin soportes · skirt.
+  - Ajustes propios de la pieza: se ponen al cortar y se anotan aquí, no en el perfil. Para `table_corner.stl` (tope para proteger la cabeza de un niño): **2 paredes y 12 % gyroid**, para que sea blando y flexible. El gyroid se comprime parejo y el TPU no se quiebra. Después de imprimir hay que limpiar los ajustes sueltos (flecha de reinicio) para que no se arrastren al próximo corte.
+  - Nombre de archivo: plugin propio `PrefijoMaterial` (copia en `cura/plugins/`). Antepone el tipo de material en mayúsculas al nombre del trabajo, por ejemplo `TPU_table_corner`, igual que la convención que ya se usaba en la SD. Verificado en el log de Cura.
+  - Post-procesado: el ícono con «1» en Cura es el script de miniatura de MRiscoC («Professional Firmware support», JPEG 180×180, ≤15 KB), activado el 19-dic. Los G-code anteriores no traen miniatura; de ahí salía «Thumbnail not found».
+  - Otros perfiles que siguen en Cura, sin revisar: PETG MEC Calibrado, PETG · mecánico · v1, PTEG, GRILON (PLA+), PPLA HATCHBOX, Polyterra PLA, Nylon Carbon, ender-3-v-2-95-a-t.
+- **2026-12-20** — Micro SD «ENDER»: 8 GB, FAT32, bloques de 4 KB; formato y tamaño correctos. Respaldo completo en el Mac (`Impresión 3D/Respaldo SD ENDER 2026-12-20/`, 60 archivos, sumas SHA-1 verificadas). De 57 G-code, solo 3 traían `M420 S1` (malla): MOUNT1, MOUNT2 y base_angulada_ducha. Se borró todo lo demás (G-code sin malla, MOUNT1 con el perfil viejo, el firmware .bin ya instalado y los archivos `._` de macOS). En la SD quedan `PETG_base_angulada_ducha.gcode` y `PETG_mount_osmo_nano.gcode` (ex MOUNT2). Ninguno trae miniatura.
