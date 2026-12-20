@@ -12,4 +12,6 @@ Preparada para Chitubox: bola hueca inclinada 17°, soportes solo en la cara pla
 
 Fuentes (20-12): tabla oficial de Creality (transparentes piden más exposición), perfiles Liqcreate para la 8K S (base 1–2 capas a ~20 s, 6 mm, 90/120 mm/min, descanso 2 s), guía de soportes de Phrozen (contacto «None», balsa Skate). Perfil propuesto para la bolita: 3,0 s · base 4 × 18–20 s · 6 transición · descanso 1,5–2 s.
 
-**Tanda 1 lista para laminar (20-12):** 9 bolitas azules en la 8K S, Chitubox Basic 2.3. Perfil: copia del de fábrica de Phrozen para la 8K S con normal 3,0 s y base 4 × 21 s (Nico subió de 20 a 21 al laminar; movimientos de fábrica). Soportes Light con contacto «None», punta 0,30, profundidad 0,2; balsa Skate de 0,8 mm. 62 ml (17,4 de soportes), 3 h 12 min.
+**Tanda 1 lista para laminar (20-12):** 9 bolitas azules en la 8K S, Chitubox Basic 2.3. Perfil: copia del de fábrica de Phrozen para la 8K S con normal 3,0 s y base 4 × 21 s (21 s por decisión de Nico; movimientos de fábrica). Soportes Light con contacto «None», punta 0,30, profundidad 0,2; balsa Skate de 0,8 mm. 62 ml (17,4 de soportes), 3 h 12 min.
+
+**Tanda 1 laminada (20-12):** base 4 × 21 s, 695 capas, 3 h 13 min. Chitubox marcó 230 islas: motas de ≤0,1 mm² en las puntas del relieve, que flotan entre 1 y 6 capas. Las borré con «Delete All Islands» en pasadas sucesivas hasta llegar a 0. En Chitubox Basic 2.3 recorrer las islas con las flechas cierra el programa.
