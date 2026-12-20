@@ -5,3 +5,6 @@ Modelo de prueba de exposición: pendiente (el `.phz` de la Sonic Mini original 
 
 | Fecha | Exposición (s) | Base (s) / n.º capas | Resultado |
 |---|---|---|---|
+
+## Bolita de Navidad (20-12)
+Preparada para Chitubox: bola hueca inclinada 17°, soportes solo en la cara plana y la espiga. Perfil propuesto: base 4 capas × 18–20 s (los perros a 25 s quedaron demasiado pegados), normal 2,4 s, 0,05 mm. Sin calibrar; faltan los valores usados en los perros.
