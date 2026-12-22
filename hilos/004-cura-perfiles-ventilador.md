@@ -70,3 +70,16 @@
   - El log de Cura confirma que el script generó la miniatura (180×180, JPEG) al guardar `TPU_table_corner` a las 17:26. Como no salió ningún mensaje de error, el firmware la aceptó y lo más probable es que la pantalla no la dibuje.
   - Según `display assets/readme.md` de MRiscoC, las pantallas DACAI y TJC necesitan actualizar su propio firmware para mostrar la vista previa; la DWIN original la muestra sin actualizar. Falta saber qué pantalla tiene esta Ender (etiqueta en la placa de la pantalla).
   - Dato aparte: a las 17:28 Cura guardó una segunda copia en una tarjeta llamada «NO NAME», distinta de «ENDER».
+- **2026-12-22** — `bumper-iphone16promax-v2.stl` (84×170×14,5 mm, TPU Grilon3 SimpliFlex) **detenido al 18 %**: se soltó adelante a la derecha. Causa probable en el corte: «TPU · v1» usa **skirt**, así que la pieza no tenía brim (la falda iba a 6,9 mm). Se imprimió a 243 °C, cama 45 °C (1.ª capa 42), ventilador 30 %, 2 paredes.
+  - Nuevo corte `TPU_bumper-iphone16promax-v2_brim.gcode` (en el Mac, `Impresión 3D/Gcode/`), sin tocar el perfil. Ajustes de la pieza, sobre «TPU · v1»:
+    | Ajuste | TPU · v1 | Este corte |
+    |---|---|---|
+    | Adherencia | skirt | **brim 8 mm, por dentro y por fuera, distancia 0** |
+    | Hotend | 243 °C | **230 °C** (pedido de Nicolás; con 241–243 °C salió bien el tope) |
+    | Cama | 45 °C (1.ª 42) | **55 °C** (también la 1.ª) |
+    | Paredes | 3 | **2** |
+    | Ventilador | 30 %, en rampa desde la 2.ª capa | **apagado las 3 primeras capas**, después 30 % |
+    Igual que el perfil: 1.ª capa 15 mm/s, gyroid 15 %, sin soportes.
+  - Verificado en el G-code: `G28` → `M420 S1`; brim a un ancho de línea (0,48 mm) de la pared, por dentro y por fuera; 230/55 °C en toda la pieza. Estimado: **3 h 38 min, 6,04 m**. Pendiente: rehacer la malla a 55 °C e imprimir.
+  - Aprendizaje: Cura sube el ventilador en rampa hasta `cool_fan_full_layer` (10 % en la 2.ª capa, 20 % en la 3.ª). Para apagarlo del todo hay que quitar esos `M106` del G-code.
+  - Aprendizaje: sí se puede laminar sin tocar el Cura abierto, con una segunda instancia que usa una copia de la configuración (`HOME` y `CFFIXED_USER_HOME` apuntando a la copia) y un plugin temporal. Repitió el corte de Nicolás con el mismo tiempo exacto (12196 s).
