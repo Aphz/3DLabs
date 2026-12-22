@@ -80,6 +80,8 @@
     | Paredes | 3 | **2** |
     | Ventilador | 30 %, en rampa desde la 2.ª capa | **apagado las 3 primeras capas**, después 30 % |
     Igual que el perfil: 1.ª capa 15 mm/s, gyroid 15 %, sin soportes.
-  - Verificado en el G-code: `G28` → `M420 S1`; brim a un ancho de línea (0,48 mm) de la pared, por dentro y por fuera; 230/55 °C en toda la pieza. Estimado: **3 h 38 min, 6,04 m**. Pendiente: rehacer la malla a 55 °C e imprimir.
+  - Verificado en el G-code: `G28` → `M420 S1`; brim a un ancho de línea (0,48 mm) de la pared, por dentro y por fuera; 230/55 °C en toda la pieza. Estimado: **3 h 38 min, 6,04 m**. Reemplazado por el corte de 0,28 mm (abajo); no se subió a la SD.
   - Aprendizaje: Cura sube el ventilador en rampa hasta `cool_fan_full_layer` (10 % en la 2.ª capa, 20 % en la 3.ª). Para apagarlo del todo hay que quitar esos `M106` del G-code.
   - Aprendizaje: sí se puede laminar sin tocar el Cura abierto, con una segunda instancia que usa una copia de la configuración (`HOME` y `CFFIXED_USER_HOME` apuntando a la copia) y un plugin temporal. Repitió el corte de Nicolás con el mismo tiempo exacto (12196 s).
+- **2026-12-22** — Corte vigente del bumper: `TPU_bumper-iphone16promax-v2_brim_0.28.gcode`. Igual al anterior salvo **capa 0,28 mm** (1.ª capa sigue en 0,24) y **242 °C** (decisión de Nicolás). Estimado: **2 h 47 min, 6,11 m**. Verificado: `G28` → `M420 S1`, 242/55 °C desde la 1.ª capa, brim a 0,48 mm de la pared por ambos lados, sin ventilador en las 3 primeras capas. Comparado por alturas con el de 0,20: no se pierde ningún detalle, solo cambian escalones en décimas.
+  - Subido por USB a la SD con su nombre largo (2.922.568 bytes, 0 errores; corto `TPU_B~25.GCO`). El protocolo binario de Marlin acepta nombres largos con puntos. Falta imprimir.
