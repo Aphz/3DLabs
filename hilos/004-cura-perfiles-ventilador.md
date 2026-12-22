@@ -85,3 +85,11 @@
   - Aprendizaje: sí se puede laminar sin tocar el Cura abierto, con una segunda instancia que usa una copia de la configuración (`HOME` y `CFFIXED_USER_HOME` apuntando a la copia) y un plugin temporal. Repitió el corte de Nicolás con el mismo tiempo exacto (12196 s).
 - **2026-12-22** — Corte vigente del bumper: `TPU_bumper-iphone16promax-v2_brim_0.28.gcode`. Igual al anterior salvo **capa 0,28 mm** (1.ª capa sigue en 0,24) y **242 °C** (decisión de Nicolás). Estimado: **2 h 47 min, 6,11 m**. Verificado: `G28` → `M420 S1`, 242/55 °C desde la 1.ª capa, brim a 0,48 mm de la pared por ambos lados, sin ventilador en las 3 primeras capas. Comparado por alturas con el de 0,20: no se pierde ningún detalle, solo cambian escalones en décimas.
   - Subido por USB a la SD con su nombre largo (2.922.568 bytes, 0 errores; corto `TPU_B~25.GCO`). El protocolo binario de Marlin acepta nombres largos con puntos. **Impresión iniciada el 2026-12-22 a las 18:15** desde la SD, por USB. Pendiente: resultado.
+- **2026-12-22** — Patitos en TPU, laminados y sin imprimir. Modelos: Ahiru Duck (Printables 83754, de Jangy, CC BY) y `Rubber_Duck-v2.stl`, ambos a 7 cm de alto. Sobre «TPU · v1»: 242 °C, cama 55 °C, 2 paredes, gyroid 12 %, brim 8 mm sin separación, ventilador apagado las 3 primeras capas, soporte **normal** solo bajo el pico (bloqueadores en el resto).
+  | Archivo | Tiempo | Filamento |
+  |---|---|---|
+  | `TPU_Ahiru_duck_7cm_brim_0.20.gcode` | 10 h 28 min | 20,2 m · 59 g |
+  | `TPU_Ahiru_duck_7cm_brim_0.28.gcode` | 8 h 16 min | 21,3 m · 62 g |
+  | `TPU_Rubber_Duck-v2_7cm_brim_0.20.gcode` | 6 h 23 min | 11,9 m · 35 g |
+  | `TPU_Rubber_Duck-v2_7cm_brim_0.28.gcode` | 5 h 1 min | 12,5 m · 37 g |
+  - Aprendizaje: el soporte en árbol de «TPU · v1» no genera nada si se limita con bloqueadores grandes, porque no puede atravesarlos. Con soporte normal sí funciona.
