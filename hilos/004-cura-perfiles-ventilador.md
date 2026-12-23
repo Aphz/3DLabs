@@ -102,3 +102,12 @@
 - **2026-12-23** — Corte `TPU_bumper-iphone16promax-v3_brim_0.28.gcode` (82,2×165,0×14,5 mm). Mismos ajustes de la v2 (242/55 °C, 0,28 mm, giroide 15 %, brim 8 mm, sin soportes, sin ventilador las 3 primeras capas) con **3 paredes** en vez de 2. Estimado de Cura: **2 h 48 min, 7,05 m, 21 g**.
   - Centrado en X 80, Y 99 y no en el centro de la cama: el brim va de X 33 a 127 y de Y 11 a 187, entero dentro de la malla (Y 10–188) y a 48 mm de la columna X≈175. Queda 1 mm de margen a lo largo: con brim de 8 mm no cabe una pieza más larga.
   - Verificado: `G28` → `M420 S1`. Copiado a la SD «ENDER» (3.156.440 bytes, idéntico tras remontar). Sin iniciar.
+- **2026-12-23** — Cenicero `Ash_Tray_v1.stl` en PETG: `PETG_Ash_Tray_v1.gcode` (80×92×35 mm). «PETG · mecánico · v1» + ajustes de la pieza: **4 paredes, 15 % gyroid** (como la base de ducha). 252/75 °C, capa 0,20, brim 4 mm con separación 0,1, sin soportes (no tiene voladizos). Estimado: **6 h 1 min, 15,9 m, 49 g**.
+  - El STL viene acostado: se giró 90° en X para que apoye en su base.
+  - Centrado en X 100, Y 99: el brim va de X 56 a 144 y de Y 49 a 149, dentro de la malla y a 31 mm de la columna X≈175. Verificado: `G28` → `M420 S1`.
+  - Control de la copia aislada de Cura con PETG: la base de ducha dio 26.367 s y 18,75 m; el corte de Nicolás del 19-dic, 26.469 s y 18,74 m.
+  - Subido por USB (6.910.124 bytes, tamaño verificado). **Impresión iniciada el 2026-12-23 a las 12:08** desde la SD, por USB.
+- **2026-12-23** — Dos subidas por USB se cortaron (70 % y 30 %). La de 12:08 usó un script corregido, [subir-gcode-usb.py](../impresoras/ender-3-v2/scripts/subir-gcode-usb.py), y no necesitó reenvíos.
+  - Causa probable: una confirmación llega incompleta o repetida y `MarlinBinaryProtocol.py` aborta en vez de reenviar. El script nuevo ignora esa confirmación y reenvía el bloque.
+  - **Efecto colateral:** si la copia queda abierta 10 s sin datos, el firmware la aborta y borra `card.filename`, que puede ser **otro archivo**. Tras el primer corte desapareció `PETG_base_angulada_ducha.gcode` de la SD y quedó la copia incompleta. El script nuevo cierra el archivo si algo falla.
+  - Pendiente: reponer `PETG_base_angulada_ducha.gcode` en la SD desde el respaldo del Mac (`Respaldo SD ENDER 2026-12-20/base_angulada_ducha.gcode`, 24.272.959 bytes, mismo tamaño).
