@@ -131,3 +131,6 @@
   | **Boquilla 0,6, capa 0,32, 4 paredes** | **7 h 25 min** | **101 g** |
   | `sample_crimp_8` (99×48×30 mm), boquilla 0,4 | 5 h 47 min | 41 g |
 - **Boquillas:** Nicolás tiene un kit oficial de Creality para filamentos abrasivos con varios diámetros. Falta leer las medidas grabadas. Cura está configurado con 0,4.
+- **2026-12-23** — Presa: el muro **no tiene T-nuts M10; solo tornillos directo al muro** (Nicolás). El corte de la mini jarra no se imprime como está: hay que revisar los anclajes. `sample_crimp_6` trae 1 orificio M10 y 1 de tornillo (6 mm), a 66 mm entre sí; `sample_crimp_8` trae 2 de tornillo y ninguno M10.
+  - Plan de Nicolás: analizar las zonas de esfuerzo con una skill que va a enviar y con eso definir los puntos de anclaje.
+  - Pendiente: material y grosor del muro, tornillos, medidas de las boquillas y peso del rollo de PETG al terminar las lamparitas. Si no alcanza, hay otro filamento parecido (por identificar) o se compra PETG de otro color.
