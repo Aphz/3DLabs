@@ -113,9 +113,12 @@
   - `PETG_base_angulada_ducha.gcode` **no se repone** en la SD: la base ya está impresa e instalada (Nicolás). El respaldo sigue en el Mac.
 - **2026-12-23** — Bumper v3 (`TPU_bumper-iphone16promax-v3_brim_0.28.gcode`): **impreso y en uso**, antes del cenicero (Nicolás).
 - **2026-12-23** — Cenicero: salió de la cama antes de las 18:45. Falta anotar cómo quedó y si el brim aguantó atrás a la derecha.
-- **2026-12-23** — Corte `PETG_lamparitas_tapas_x15.gcode`: 15 piezas en una cama. **Sin iniciar.**
+- **2026-12-23** — Corte `PETG_lamparitas_tapas_x15.gcode`: 15 piezas en una cama. **Descartado** (Nicolás: en PETG solo lo necesario para los regalos).
   - Piezas: 4 de las lamparitas (`mama_base`, `mama_tapa_matriz`, `papa_base`, `papa_tapa_mastil`), 9 tapas de bolita, 1 tapa Coloso y 1 mini mosquetón.
   - «PETG · mecánico · v1» + ajustes de la pieza: **capa 0,24, 4 paredes, 15 % gyroid**. 252/75 °C, brim 4 mm con separación 0,1, sin soportes (solo puentes cortos). Verificado: `G28` → `M420 S1`.
   - Estimado de Cura: **10 h 36 min, 30,7 m, 94 g**. A 0,28 son 9 h 21 min.
   - Solo las 4 piezas de las lamparitas: 11 h 34 min a 0,20 y 8 h 37 min a 0,28. Las paredes son delgadas y salen casi macizas, por eso las 6 h del plan no alcanzaban.
   - El trebuchet de 28 mm (Printables 1283139) no cabe entero en la malla: el brazo mide 200 mm y los 2 marcos 165×55×117 mm.
+- **2026-12-23** — Corte vigente: `PETG_lamparitas_x4.gcode`, solo las 4 piezas de las lamparitas, con los mismos ajustes (capa 0,24). Estimado: **9 h 46 min, 29,0 m, 88 g**. Verificado: `G28` → `M420 S1`, 252/75 °C, brim dentro de la malla (X 13–160, Y 26–172). Sin iniciar.
+  - PETG disponible: 200–300 g, estimado por Nicolás sin pesar.
+  - Trebuchet: pasa a **PLA** (Nicolás). Calculado con el perfil de PETG, 2 paredes y 0,28: 15 h, 122 g. Falta cortarlo con el perfil de PLA.
