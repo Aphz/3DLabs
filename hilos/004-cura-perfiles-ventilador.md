@@ -122,3 +122,12 @@
 - **2026-12-23** — Corte vigente: `PETG_lamparitas_x4.gcode`, solo las 4 piezas de las lamparitas, con los mismos ajustes (capa 0,24). Estimado: **9 h 46 min, 29,0 m, 88 g**. Verificado: `G28` → `M420 S1`, 252/75 °C, brim dentro de la malla (X 13–160, Y 26–172). Sin iniciar.
   - PETG disponible: 200–300 g, estimado por Nicolás sin pesar.
   - Trebuchet: pasa a **PLA** (Nicolás). Calculado con el perfil de PETG, 2 paredes y 0,28: 15 h, 122 g. Falta cortarlo con el perfil de PLA.
+- **2026-12-23** — `PETG_lamparitas_x4.gcode` **iniciado a mano desde la SD cerca de las 19:00** (Nicolás). A las 19:10, primera capa con 2 anillos listos y bien pegados. Término estimado: 4:50. No abrir el USB mientras imprime.
+- **2026-12-23** — El trebuchet se cambia por una **presa de escalada** en PETG (Nicolás). Elegida: `sample_crimp_6` («incut mini jug») de [Not Enough Crimps](https://www.printables.com/model/681106-not-enough-crimps-sample-pack-climbing-holds), de BMO_FUSE, CC BY-NC-ND. 115×79×34 mm. Orificio de 10,65 mm (perno M10 o 3/8") y otro de 6 mm para tornillo. Sin iniciar.
+  - El autor pide 6 paredes, 30 % de relleno o más, piel rugosa (fuzzy skin 0,3 mm), sin soportes y no apretar de más el perno. Él usó una Ender 3 Pro.
+  | Corte (40 % gyroid, piel rugosa) | Tiempo | PETG |
+  |---|---|---|
+  | Boquilla 0,4, capa 0,24, 6 paredes | 14 h 2 min | 101 g |
+  | **Boquilla 0,6, capa 0,32, 4 paredes** | **7 h 25 min** | **101 g** |
+  | `sample_crimp_8` (99×48×30 mm), boquilla 0,4 | 5 h 47 min | 41 g |
+- **Boquillas:** Nicolás tiene un kit oficial de Creality para filamentos abrasivos con varios diámetros. Falta leer las medidas grabadas. Cura está configurado con 0,4.
