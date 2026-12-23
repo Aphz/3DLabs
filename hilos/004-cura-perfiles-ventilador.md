@@ -97,3 +97,8 @@
   | `TPU_Rubber_Duck-v2_7cm_brim_0.20.gcode` | 6 h 23 min | 11,9 m · 35 g |
   | `TPU_Rubber_Duck-v2_7cm_brim_0.28.gcode` | 5 h 1 min | 12,5 m · 37 g |
   - Aprendizaje: el soporte en árbol de «TPU · v1» no genera nada si se limita con bloqueadores grandes, porque no puede atravesarlos. Con soporte normal sí funciona.
+- **2026-12-23** — Pato `TPU_Ahiru_duck_7cm_brim_0.28.gcode`: **terminó bien** (Nicolás).
+- **2026-12-23** — Brim de la v2: se soltó **atrás a la derecha** (Nicolás). Calza con la lectura del 22-dic: brim hasta Y 208, fuera de la malla (Y 188), y borde derecho en X 165.
+- **2026-12-23** — Corte `TPU_bumper-iphone16promax-v3_brim_0.28.gcode` (82,2×165,0×14,5 mm). Mismos ajustes de la v2 (242/55 °C, 0,28 mm, giroide 15 %, brim 8 mm, sin soportes, sin ventilador las 3 primeras capas) con **3 paredes** en vez de 2. Estimado de Cura: **2 h 48 min, 7,05 m, 21 g**.
+  - Centrado en X 80, Y 99 y no en el centro de la cama: el brim va de X 33 a 127 y de Y 11 a 187, entero dentro de la malla (Y 10–188) y a 48 mm de la columna X≈175. Queda 1 mm de margen a lo largo: con brim de 8 mm no cabe una pieza más larga.
+  - Verificado: `G28` → `M420 S1`. Copiado a la SD «ENDER» (3.156.440 bytes, idéntico tras remontar). Sin iniciar.
