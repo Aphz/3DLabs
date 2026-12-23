@@ -88,6 +88,7 @@
   - **Resultado: terminó completo** (retirado de la placa antes de las 21:24). El brim quedó muy pegado en unos tramos y se soltó fácil en otros (Nicolás; falta saber en cuáles).
   - Lectura con los datos, sin confirmar: el brim llegaba a Y 208 y la malla solo mide hasta Y 188, así que los últimos 20 mm de atrás iban sin medir; y su borde derecho (X 165) cae en la bajada hacia la columna X≈175. El Z offset (−3,32) es parejo en toda la cama y no explica diferencias por tramos.
   - Pato elegido: `TPU_Ahiru_duck_7cm_brim_0.28.gcode`. Su primera capa va de X 84 a 151 y de Y 59 a 166, dentro de la malla y lejos de esa columna.
+    Copiado a la SD «ENDER» desde el Mac el 2026-12-22 a las 21:28 (17.938.644 bytes, idéntico al original tras remontar la tarjeta). Sin iniciar.
 - **2026-12-22** — Patitos en TPU, laminados y sin imprimir. Modelos: Ahiru Duck (Printables 83754, de Jangy, CC BY) y `Rubber_Duck-v2.stl`, ambos a 7 cm de alto. Sobre «TPU · v1»: 242 °C, cama 55 °C, 2 paredes, gyroid 12 %, brim 8 mm sin separación, ventilador apagado las 3 primeras capas, soporte **normal** solo bajo el pico (bloqueadores en el resto).
   | Archivo | Tiempo | Filamento |
   |---|---|---|
