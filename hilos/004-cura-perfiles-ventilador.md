@@ -190,3 +190,19 @@
 - **2026-12-24** — En cola tras la cama de PLA: organizador de controles en PETG, [Modern Remote Control Holder](https://makerworld.com/es/models/547497-modern-remote-control-holder-remote-caddy) (Deltaprints, CC BY-NC-ND). El autor indica 123 g y 2 h en una Bambu: 0,28 mm, 2 paredes, 5 %. Falta descargarlo (MakerWorld pide sesión) y ver si cabe en la malla nueva. Viene otro rollo de PETG en camino.
 - **2026-12-24** — Recorrido de la cama con 2 fotos de Nicolás (cámara fija, regla apoyada junto a la placa): **231,9 mm** entre atrás y adelante, ±0,5 mm si la regla no se corrió. Falta confirmar que las fotos son en el clic de atrás y en el tope de adelante. Y 230 a 81,2 pasos/mm serían 233,45 mm si la mecánica es de 80: 1,5 mm más que lo medido. Calza con la hipótesis del golpe al final; falta la prueba de 200 mm.
 - **2026-12-24** — Recorrido del carro X con 2 fotos de Nicolás (regla junto a la barra): **unos 26–28 cm**, estimado porque el cabezal está más alto que la regla. Es más que los 230 configurados y que los 248 que el firmware da como límite de fábrica. Propuesta, sin aplicar: subir el tope de X a 245, para que la sonda llegue a X 213 en vez de 198, después de probarlo despacio.
+- **2026-12-24** — **Corrección de la cama, aplicada y guardada** (`M500`). Prueba de Y con cama y regla fotografiadas: 200 mm ordenados fueron **unos 202,6 mm reales**. La mecánica es de 80 pasos/mm.
+  | | Antes | Ahora |
+  |---|---|---|
+  | Pasos X/Y | 81,2 | **80** |
+  | Tope Y | 230 (unos 233 mm reales; el recorrido es de 231,9) | **228** |
+  | Tope X | 230 (unos 233 mm reales) | **232** |
+  | Malla | X 10–197, Y 10–188 | **X 10–200, Y 10–185** |
+  | Cura (máquina «Creality Ender-3 / Ender-3 v2») | 235 × 235, final en Y 235 | **230 × 228, final en Y 200** |
+  - En X no se hizo la prueba de 200 mm: el 80 se supuso por ser la misma mecánica. Falta comprobarlo con la catapulta de la mañana (ancho cerca de 62,1 mm si X también iba pasado; 61,2 si no).
+  - **X 243 choca con el tope** (Nicolás lo oyó): no pasar de 232.
+  - Piezas impresas antes de hoy: salieron un 1,5 % más largas en Y.
+- **2026-12-24** — Esquinas a 63 °C: diferencia de 0,03–0,04 mm; no se giran perillas. La primera malla nueva (16:30) se descartó: bordes 0,15 mm más altos que el centro, al revés del sondeo directo, probablemente porque la cama no estaba estable. Aprendizaje: dejar la cama unos 25 min caliente y contrastar la malla con las esquinas.
+- **2026-12-24** — **Malla vigente** (16:48, ranura 0): rango 0,196 mm, calza con las esquinas a 0,03 mm. [Valores](../impresoras/ender-3-v2/malla-2026-12-24-63C.txt). La de la mañana quedó en la ranura 1. El punto 58 volvió a fallar en la secuencia aunque la cama ya no llega al tope: esa no era la causa.
+- **2026-12-24** — Corte `PLA_catapulta_y_shingeki.gcode`: catapulta, llavero Titán Colosal (45,7×54,5×4 mm), marcapáginas y llave. GRILON+ con los ajustes de la catapulta anterior. **5 h 6 min, 14,9 m, 44,5 g.** Extrusión en X 13–185, Y 12–179.
+  - Brim de 4 mm sin separación modelado solo en las 3 piezas chicas; falda para el conjunto, porque el brim de Cura uniría las bisagras. Líneas del titán engrosadas, tubo de la llave relleno y apoyada plana.
+- **2026-12-24** — Organizador de controles (140×140×100 mm), PETG a 0,28, 2 paredes, giroide 5 %: **15 h 53 min, 181 g**, sin soportes. Con macizas de 0,84 mm: 13 h 21 min, 150 g. Quedan entre 110 y 210 g: esperar el rollo nuevo o pesar.
