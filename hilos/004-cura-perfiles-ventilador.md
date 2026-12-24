@@ -166,3 +166,9 @@
 - **2026-12-24** — Esquinas medidas por USB con la cama a 63 °C (`G30`, 4 pasadas): adelante izq. −0,09, adelante der. −0,12, atrás der. −0,08, atrás izq. −0,08, centro +0,03. Entre esquinas hay 0,04 mm: **no se giran perillas**.
   - El centro queda 0,12 mm sobre las esquinas; en la malla guardada, a 75 °C, eran 0,06. La malla guardada no representa bien la cama a 63 °C. Medir de nuevo queda a decisión de Nicolás.
   - `C35` respondió «ok» en segundos, sin medir: el asistente no corrió por USB.
+- **2026-12-24** — PLA: el referente es el perfil **«GRILON+»**, que daba buen resultado (Nicolás; falta que confirme el rollo). Es también el de PLA más usado en el respaldo de la SD: 219/63 °C, capa 0,24. Los dos cortes se rehicieron respetándolo y reemplazan a los de la tabla anterior:
+  | Archivo | Tiempo de Cura | PLA |
+  |---|---|---|
+  | **`PLA_catapulta_y_llavero.gcode`** | **3 h 59 min** | 11,8 m · 35 g |
+  | `PLA_catapulta.gcode` | 3 h 29 min | 10,3 m · 31 g |
+  - Del perfil: capa 0,24 (1.ª 0,20), flujo 102 %, 72 mm/s, 2 paredes, 4 capas arriba y abajo. Propio de la pieza: giroide 25 %, falda y 1.ª capa −0,2 mm en horizontal. Verificado: `G28` → `M420 S1`, falda en X 14–146.
