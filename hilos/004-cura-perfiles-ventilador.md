@@ -153,3 +153,12 @@
   - Nicolás: siempre ha existido **un pequeño salto cuando la cama va hacia atrás** (eje Y). En 3 mallas (la previa y la de 55 °C del 22-dic, y la de 75 °C del 23-dic) no hay quiebre entre filas de Y: el promedio cambia como máximo 0,03 mm de una a otra. El escalón X 150→174 sí está en las 3. Serían dos cosas distintas.
   - **Punto 58 de la sonda** (falló el 22 y el 23-dic): calculado con el código del firmware, sin verlo en la impresora, es **X 33, Y 188**, la fila de más atrás. Al medirla, la boquilla está en Y 228 de 230: la cama va casi al tope hacia adelante. Cuando un punto falla, el firmware rellena su valor con un cálculo.
   - Orden de revisión: primero la cama (ruedas, excéntricas, ranura, correa), después el carro X.
+- **2026-12-24** — Cambio de orden (Nicolás): primero los regalos en PLA. La pelota de TPU queda para después y las piezas negras de las lamparitas sirven, no se repiten.
+- **2026-12-24** — Cortes en PLA, sin iniciar. Modelos: [catapulta print-in-place](https://www.printables.com/model/796686-print-in-place-pop-up-catapult) (Windrose) y [llavero Alas de la Libertad](https://www.printables.com/model/741934-wings-of-freedom-keychain) (Matěj Hošek, CC BY-SA), en 1 color.
+  | Archivo | Tiempo de Cura | PLA |
+  |---|---|---|
+  | **`PLA_catapulta_y_llavero.gcode`** | **4 h 35 min** | 12,1 m · 36 g |
+  | `PLA_catapulta.gcode` | 4 h 2 min | 10,6 m · 32 g |
+  - Base «GRILON+» (219/63 °C, ventilador 100 %) con ajustes de la pieza: capa 0,20, 2 paredes, giroide 25 % (el autor pide 25 % en el brazo), flujo 100 %, sin soportes, 1.ª capa −0,2 mm en horizontal para no soldar las bisagras.
+  - **Falda y no brim:** con brim, Cura rellena los huecos entre las piezas móviles y une las bisagras.
+  - Verificado: `G28` → `M420 S1`; piezas en X 22–138, falda en X 14–146, Y 22–176, fuera del escalón. Copias idénticas al corte.
