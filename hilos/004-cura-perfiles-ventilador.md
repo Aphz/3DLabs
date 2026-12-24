@@ -139,3 +139,5 @@
 - **2026-12-24** — Corte `PETG_tapas_bolita_x9.gcode`: 9 tapas de bolita (9,1×9,1×9,7 mm). «PETG · mecánico · v1» + capa 0,24, 4 paredes, giroide 15 %. Estimado de Cura: **32 min, 1,07 m, 3,3 g**. Sin iniciar.
   - Verificado: `G28` → `M420 S1`, 252/75 °C, extrusión de la pieza y el brim en X 67–123, Y 71–127, dentro de la malla. Copia idéntica al corte.
 - **2026-12-24** — Pelota de TPU para regalo: sin cortar. El modelo elegido ([TPU or Flex Ball](https://www.printables.com/model/798001-tpu-or-flex-ball)) tiene ranuras abiertas. Falta elegir entre ese y una pelota cerrada de 8 cm.
+- **2026-12-24** — `PETG_tapas_bolita_x9.gcode` subido por USB (2.360.062 bytes, completo, ningún archivo desaparecido) e **iniciado a las 7:15** con OK de Nicolás. Término estimado: cerca de las 7:55.
+  - La lectura posterior falló: al abrir el puerto, `termios.error (22, Invalid argument)` dos veces seguidas. Causa desconocida. No se insistió para no arriesgar un reinicio; la primera capa queda sin verificar por USB.
