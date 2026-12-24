@@ -30,5 +30,6 @@ Fuentes (20-12): tabla oficial de Creality (transparentes piden más exposición
 - **Corte vigente (24-12, 17:37): base 4 × 11 s** (decisión de Nicolás). `RESINA_MEZCLA_AZUL_pantallas_x2_y_salchicha_base11_8KS.prz`: normal 3,5 s, 6 de transición (10,3 → 6,9 s), 1760 capas, 75,1 ml, 8 h 19 min, 0 islas. Los cortes de 30 s y 21 s se descartaron; el de 14 s no llegó a guardarse.
   - **Resultado de las bolitas (base 4 × 21 s):** tan pegadas que costó mucho sacarlas; hubo que lijar la placa y se perdió parte del patrón de adherencia.
   - Resina: Creality Standard Resin Plus, transparente + azul transparente + un toque de negro sólido (azul ahumado).
-  - Fundamento: Phrozen da 9,5 ± 2,5 s (Speed Plus Black), 11 ± 2 s (Aqua azul/gris) y 11 ± 4 s (negra lavable) para esta impresora. **Sin probar con esta mezcla.** Riesgo: que se suelte.
+  - Fundamento: Phrozen da 9,5 ± 2,5 s (Speed Plus Black), 11 ± 2 s (Aqua azul/gris) y 11 ± 4 s (negra lavable) para esta impresora. Riesgo: que se suelte.
+  - **En curso (24-12, 20:35):** los 2 anillos y la base del perro siguen pegados con 4 × 11 s (visto por Nicolás). Falta ver el final y si se despegan bien de la placa.
   - Se puede comprobar en el archivo: en el `.prz` V3.0 los valores van en `float` big-endian; la base general está en el byte 195369 y cada capa trae su altura dos veces seguida de su exposición.
