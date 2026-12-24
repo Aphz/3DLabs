@@ -135,3 +135,7 @@
   - Plan de Nicolás: analizar las zonas de esfuerzo con una skill que va a enviar y con eso definir los puntos de anclaje.
   - Pendiente: material y grosor del muro, tornillos, medidas de las boquillas y peso del rollo de PETG al terminar las lamparitas. Si no alcanza, hay otro filamento parecido (por identificar) o se compra PETG de otro color.
   - Skill de esfuerzos: Nicolás no la encontró. Candidatas vistas, sin instalar ni probar: [Topopt](https://mcpmarket.com/server/topopt) (aligera STL), [MakerSim](https://mcpmarket.com/server/makersim) (esfuerzos en STL) y [Strecs3D](https://github.com/tomohiron907/Strecs3D) (relleno variable, requiere un análisis previo). En pausa hasta terminar las lamparitas.
+- **2026-12-24** — A las 7:06 Nicolás avisa que la Ender está libre para más PETG. Falta anotar cómo quedaron las lamparitas y pesar el rollo.
+- **2026-12-24** — Corte `PETG_tapas_bolita_x9.gcode`: 9 tapas de bolita (9,1×9,1×9,7 mm). «PETG · mecánico · v1» + capa 0,24, 4 paredes, giroide 15 %. Estimado de Cura: **32 min, 1,07 m, 3,3 g**. Sin iniciar.
+  - Verificado: `G28` → `M420 S1`, 252/75 °C, extrusión de la pieza y el brim en X 67–123, Y 71–127, dentro de la malla. Copia idéntica al corte.
+- **2026-12-24** — Pelota de TPU para regalo: sin cortar. El modelo elegido ([TPU or Flex Ball](https://www.printables.com/model/798001-tpu-or-flex-ball)) tiene ranuras abiertas. Falta elegir entre ese y una pelota cerrada de 8 cm.
