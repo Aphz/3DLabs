@@ -149,3 +149,4 @@
   - Fade en 0: la malla compensa en toda la altura, así que no es un corte de fade. Placa de la tapa: 2,4 mm macizos (10 capas al 100 %), ventilador 40 %, flujo 100,5 %. Las retracciones se reparten parejo entre izquierda y derecha: el corte no explica por sí solo un lado peor.
   - Hipótesis por probar: el escalón viene del carro o del riel X y no de la cama. La sonda va 31,4 mm a la izquierda de la boquilla, así que al medir X 174 el carro está en X 205; en ese caso la malla corregiría en el lugar equivocado.
   - Mientras tanto: piezas y brim con X menor que 145.
+- **2026-12-24** — Plan de Nicolás al terminar las tapas: sacarlas, Tramming Wizard y malla nueva. Según el código fuente de MRiscoC-20260106: `G35` no está activado; el asistente está en Preparar → Recorrido Cama → Tramming Wizard, y por USB es `C35`. Usa la sonda en las esquinas de la malla (X 10/197, Y 10/188), tolerancia 0,05 mm. No calienta la cama por su cuenta: hay que ponerla a 75 °C antes.
