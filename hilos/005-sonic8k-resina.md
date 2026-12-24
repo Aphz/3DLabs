@@ -27,3 +27,8 @@ Fuentes (20-12): tabla oficial de Creality (transparentes piden más exposición
   - Perro al 43 %: **77 mm de largo × 28 de ancho × 42 de alto**, unido en un solo cuerpo, macizo. Va parado con la nariz hacia arriba; soportes en cola, patas y lado de atrás de las orejas, y uno solo bajo el nudo de la nariz. Cuello del nudo: 1,55 mm, sin engrosar (Nicolás).
   - Posición en Chitubox: pantallas X −13,85 / Y 0; perro X 66,6 / Y 11,6 / Z 3,9. Unos 2 mm entre la base del perro y la pantalla. Soportes Light con punta 0,40 cada 3 mm, balsa Skate.
   - Chitubox se cerró mientras se arrastraba el visor de capas; al reabrir ofrece el autoguardado y sirve. Guardar el proyecto antes de laminar.
+- **Corte vigente (24-12, 17:37): base 4 × 11 s** (decisión de Nicolás). `RESINA_MEZCLA_AZUL_pantallas_x2_y_salchicha_base11_8KS.prz`: normal 3,5 s, 6 de transición (10,3 → 6,9 s), 1760 capas, 75,1 ml, 8 h 19 min, 0 islas. Los cortes de 30 s y 21 s se descartaron; el de 14 s no llegó a guardarse.
+  - **Resultado de las bolitas (base 4 × 21 s):** tan pegadas que costó mucho sacarlas; hubo que lijar la placa y se perdió parte del patrón de adherencia.
+  - Resina: Creality Standard Resin Plus, transparente + azul transparente + un toque de negro sólido (azul ahumado).
+  - Fundamento: Phrozen da 9,5 ± 2,5 s (Speed Plus Black), 11 ± 2 s (Aqua azul/gris) y 11 ± 4 s (negra lavable) para esta impresora. **Sin probar con esta mezcla.** Riesgo: que se suelte.
+  - Se puede comprobar en el archivo: en el `.prz` V3.0 los valores van en `float` big-endian; la base general está en el byte 195369 y cada capa trae su altura dos veces seguida de su exposición.
