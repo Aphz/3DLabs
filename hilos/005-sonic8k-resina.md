@@ -15,3 +15,9 @@ Fuentes (20-12): tabla oficial de Creality (transparentes piden más exposición
 **Tanda 1 lista para laminar (20-12):** 9 bolitas azules en la 8K S, Chitubox Basic 2.3. Perfil: copia del de fábrica de Phrozen para la 8K S con normal 3,0 s y base 4 × 21 s (21 s por decisión de Nico; movimientos de fábrica). Soportes Light con contacto «None», punta 0,30, profundidad 0,2; balsa Skate de 0,8 mm. 62 ml (17,4 de soportes), 3 h 12 min.
 
 **Tanda 1 laminada (20-12):** base 4 × 21 s, 695 capas, 3 h 13 min. Chitubox marcó 230 islas: motas de ≤0,1 mm² en las puntas del relieve, que flotan entre 1 y 6 capas. Las borré con «Delete All Islands» en pasadas sucesivas hasta llegar a 0. En Chitubox Basic 2.3 recorrer las islas con las flechas cierra el programa.
+
+## Pantallas de lamparitas (24-12)
+2 piezas de pared de 2 mm con el anillo directo a la placa, sin soportes. 1760 capas, 56,9 ml, **8 h 22 min**, 0 islas. Sin imprimir todavía.
+- Resina: **mezcla de transparente con azul transparente**, proporción sin definir. Perfil: 0,05 mm · normal **3,5 s** · base **5 × 30 s** · 6 de transición · movimientos de fábrica de Phrozen. **Estimado, sin calibrar.**
+- Normal: 3,0 s funcionó con la azul (perros). Creality dice que los transparentes piden algo más, así que se sube 0,5 s. Referencia de otra marca: Phrozen trae 2,0 s para Aqua Blue y 10,5 s para Aqua Clear en esta impresora. Si la transparente no es Creality, 3,5 s puede quedar corto.
+- Base: 5 × 30 s y no los 4 × 21 s de la bolita, porque aquí no hay balsa: el contacto es solo un anillo de 2 mm y sostiene la pieza más de 8 h.
