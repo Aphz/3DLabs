@@ -172,3 +172,15 @@
   | **`PLA_catapulta_y_llavero.gcode`** | **3 h 59 min** | 11,8 m · 35 g |
   | `PLA_catapulta.gcode` | 3 h 29 min | 10,3 m · 31 g |
   - Del perfil: capa 0,24 (1.ª 0,20), flujo 102 %, 72 mm/s, 2 paredes, 4 capas arriba y abajo. Propio de la pieza: giroide 25 %, falda y 1.ª capa −0,2 mm en horizontal. Verificado: `G28` → `M420 S1`, falda en X 14–146.
+- **2026-12-24** — Malla nueva a **63 °C** (ranura 0; la de ayer queda en la ranura 1). Rango 0,17 mm; 0,14 en X 10–150. El escalón X 150→174 sigue: 0,08–0,14 mm. Falló otra vez el punto 58 en la secuencia, pero medido suelto respondió 2 de 2 veces (−0,035, contra −0,023 calculado).
+- **2026-12-24** — `PLA_catapulta_y_llavero.gcode` **iniciado a las 9:00** desde la SD (Nicolás): PLA+, cable USB nuevo, purga de 100 mm a 230 °C en X 0 / Y 0, en el aire. Término estimado: cerca de las 13:05.
+- **2026-12-24** — **Límites que no calzan** (pregunta de Nicolás). Nada cambiado todavía.
+  | Parte | X | Y |
+  |---|---|---|
+  | Cura (volumen) | 0–235 | 0–235 (Cura bloquea 9,5 mm adelante y atrás) |
+  | Firmware (tope por software) | 0–230 | 0–230 |
+  | Malla medida | 10–197 | 10–188 |
+  | Final del G-code | 0 | **235**, recortado a 230 |
+  - Comprobado: fuera de la malla el firmware **extrapola** la última celda, no deja la altura en 0. Con la malla de hoy eso suma hasta 0,11 mm atrás y 0,09 a la derecha. La malla cubre el 63 % del área. La sonda no puede pasar de X 198,6 / Y 189,6 con los topes actuales.
+  - Comprobado: pasos X/Y en **81,2** (de fábrica, 80). Y 230 son 18.676 pasos, es decir, **233,45 mm si la mecánica es de 80 pasos/mm**, más que los 231 que el firmware indica como límite físico. Hipótesis: por eso la cama suena forzada al final.
+  - Por hacer con la impresora libre: medir el recorrido a mano con motores sueltos y comprobar 200 mm ordenados contra 200 mm reales, en X y en Y.
