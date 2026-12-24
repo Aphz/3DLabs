@@ -206,3 +206,4 @@
 - **2026-12-24** — Corte `PLA_catapulta_y_shingeki.gcode`: catapulta, llavero Titán Colosal (45,7×54,5×4 mm), marcapáginas y llave. GRILON+ con los ajustes de la catapulta anterior. **5 h 6 min, 14,9 m, 44,5 g.** Extrusión en X 13–185, Y 12–179.
   - Brim de 4 mm sin separación modelado solo en las 3 piezas chicas; falda para el conjunto, porque el brim de Cura uniría las bisagras. Líneas del titán engrosadas, tubo de la llave relleno y apoyada plana.
 - **2026-12-24** — Organizador de controles (140×140×100 mm), PETG a 0,28, 2 paredes, giroide 5 %: **15 h 53 min, 181 g**, sin soportes. Con macizas de 0,84 mm: 13 h 21 min, 150 g. Quedan entre 110 y 210 g: esperar el rollo nuevo o pesar.
+- **2026-12-24** — `PLA_catapulta_y_shingeki.gcode` subido por USB (9.756.392 bytes, completo, ningún archivo desaparecido) e **iniciado a las 17:06** con OK de Nicolás: purga de 100 mm a 230 °C en X 0 / Y 0, malla de las 16:48. Término estimado: cerca de las 22:15.
