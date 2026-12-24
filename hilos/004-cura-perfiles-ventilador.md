@@ -162,3 +162,7 @@
   - Base «GRILON+» (219/63 °C, ventilador 100 %) con ajustes de la pieza: capa 0,20, 2 paredes, giroide 25 % (el autor pide 25 % en el brazo), flujo 100 %, sin soportes, 1.ª capa −0,2 mm en horizontal para no soldar las bisagras.
   - **Falda y no brim:** con brim, Cura rellena los huecos entre las piezas móviles y une las bisagras.
   - Verificado: `G28` → `M420 S1`; piezas en X 22–138, falda en X 14–146, Y 22–176, fuera del escalón. Copias idénticas al corte.
+- **2026-12-24** — Las 9 tapas de PETG salieron (Nicolás). El brim quedó muy pegado a la pieza y poco a la cama; las de adelante se pegaron más que las de atrás. Desde ahora, **brim sin separación** (0).
+- **2026-12-24** — Esquinas medidas por USB con la cama a 63 °C (`G30`, 4 pasadas): adelante izq. −0,09, adelante der. −0,12, atrás der. −0,08, atrás izq. −0,08, centro +0,03. Entre esquinas hay 0,04 mm: **no se giran perillas**.
+  - El centro queda 0,12 mm sobre las esquinas; en la malla guardada, a 75 °C, eran 0,06. La malla guardada no representa bien la cama a 63 °C. Medir de nuevo queda a decisión de Nicolás.
+  - `C35` respondió «ok» en segundos, sin medir: el asistente no corrió por USB.
