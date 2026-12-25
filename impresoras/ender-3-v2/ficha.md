@@ -7,7 +7,13 @@
 - Extrusor/hotend Sprite Pro (directo, hasta 300 °C, termistor tipo 13).
 - Carrete al costado, dentro de un deshumidificador.
 
+## Filamentos nuevos (llegaron el 25-12-2026, sellados, 1 kg, 1,75 mm; datos de la etiqueta)
+- **PETG negro Tronxy**: 230–260 °C.
+- **PETG amarillo transparente** G6192, lote CG6AGAI, sin marca visible: 240–270 °C.
+- **PLA+ amarillo eSUN**: 210–230 °C, cama 45–60 °C, ventilador 100 %.
+
 ## Firmware instalado
+- Pantalla DACAI: firmware de MRiscoC (`dacai_update.zip`) desde el 25-12-2026; muestra la vista previa.
 - Desde 2026-12-16: Marlin 2.1.4 MRiscoC 20260106 compilado a medida `Ender3V2-422-BLTUBL-T13-MPC` (junction deviation 0,10). Antes: 2.1.3 del 27-01-2024 con classic jerk. Ver [hilo 003](../../hilos/003-ender-firmware.md).
 
 ## Configuración (M503 del 2026-12-15, [copia](m503-2026-12-15.txt))
