@@ -224,3 +224,4 @@
   |---|---|---|---|
   | `PETG_presas_A_D_M6.gcode` | A y D a M6 | 11 h 26 min | 115 g |
   | `PETG_presas_A_D_E_originales.gcode` | A, D y E originales | 14 h 19 min | 147 g |
+- **2026-12-25, 12:49** — **Iniciada** `PETG_presas_A_D_M6.gcode` con el PETG amarillo transparente nuevo (252/75 °C), tras purgar 100 mm. Término estimado: cerca de las 0:20. Falta ver la primera capa.
