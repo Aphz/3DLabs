@@ -3,6 +3,7 @@
 ## Hardware
 - Placa Creality 4.2.2 (STM32F103), conexión USB CH340 a **250000 baudios**.
 - Sonda CR-Touch, offset X−31,4 Y−40,4 Z−3,32 mm.
+- Pantalla **DACAI** (大彩) 3SZCX48270M043, V415, Rev 1.3, Allwinner F1C100s, ranura micro SD propia. Usa la carpeta `private`, no `DWIN_SET`.
 - Extrusor/hotend Sprite Pro (directo, hasta 300 °C, termistor tipo 13).
 - Carrete al costado, dentro de un deshumidificador.
 
