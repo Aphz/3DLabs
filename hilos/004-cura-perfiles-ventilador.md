@@ -219,3 +219,8 @@
   | **A, capa 0,28** | **9 h 43 min** | **98 g** |
   | A + D, capa 0,20 | 15 h 43 min | 114 g |
   - Listo `PETG_presa_A_mano_M6.gcode` (A, 0,28; final en Y200). Sin iniciar. Falta confirmar tipo de cabeza y largo de los tornillos.
+- **2026-12-25** — Plan de Nicolás: imprimir primero las adaptadas a M6 y después 2 o 3 originales sin modificar, con los mismos ajustes, para compararlas en el muro. En el muro hay pernos y tornillos planos y cónicos, y golillas. Las originales llevan tornillo n.º 8 (orificio de 5 mm). Las dos camas quedaron en la SD, sin iniciar:
+  | Archivo (capa 0,28) | Presas | Tiempo | PETG |
+  |---|---|---|---|
+  | `PETG_presas_A_D_M6.gcode` | A y D a M6 | 11 h 26 min | 115 g |
+  | `PETG_presas_A_D_E_originales.gcode` | A, D y E originales | 14 h 19 min | 147 g |
