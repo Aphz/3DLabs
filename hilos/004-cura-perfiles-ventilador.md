@@ -225,3 +225,9 @@
   | `PETG_presas_A_D_M6.gcode` | A y D a M6 | 11 h 26 min | 115 g |
   | `PETG_presas_A_D_E_originales.gcode` | A, D y E originales | 14 h 19 min | 147 g |
 - **2026-12-25, 12:49** — **Iniciada** `PETG_presas_A_D_M6.gcode` con el PETG amarillo transparente nuevo (252/75 °C), tras purgar 100 mm. Término estimado: cerca de las 0:20. Falta ver la primera capa.
+- **2026-12-26** — `PETG_presas_A_D_M6.gcode` y `PETG_presas_A_D_E_originales.gcode` **terminadas**; las 5 presas están al sol en una prueba (Nicolás). Falta el resultado.
+- **2026-12-26** — Listo `PETG_presas_B_C_F_originales.gcode`: las 3 que faltaban de la Side Vase Collection, originales sin modificar y con los mismos ajustes que A/D/E (comparados: ninguna diferencia). Una sola cama: **21 h 53 min, 224 g, 73,4 m**, capa 0,28. Sin iniciar; falta copiarla a la SD.
+  - Medidas: B 39×142×32 mm (2 tornillos), C 43×120×35 (2), F 89×159×52 (3). Solo se giraron en la cama (B 3°, F 180°).
+  - Extrusión con brim X 15,4–194,6, Y 11,1–183,4: dentro de la malla (X 10–200, Y 10–185). Final en Y 200.
+  - **F** tiene 16,7 cm² de voladizo sobre 55° (la que más tenía hasta ahora, A, 1,7): es el techo de su cavidad, a 12–20 mm de alto. Va sin soportes, igual que las otras y que el archivo del diseñador (aunque a capa 0,12); ahí pueden quedar hilos colgando.
+  - PETG amarillo: gastados unos 262 g más purgas; quedan unos 735 g si el rollo partió con 1 kg. Alcanza.
